@@ -1,3 +1,4 @@
+# Node
 node_modules/
 dist/
 build/
@@ -7,9 +8,11 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# Env (nunca subir secretos)
 .env
 .env.*.local
 
+# OS / Editor
 .DS_Store
 Thumbs.db
 .vscode/
